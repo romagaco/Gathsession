@@ -1,0 +1,35 @@
+@use "header";
+
+@use "left";
+
+@use "right";
+
+
+body {
+    background-color: #2B2D38;
+    margin-left: 10rem;
+    margin-right: 10rem;
+    margin-top: 2rem;
+    margin-bottom: 0;
+    background-image: 
+    url("../img/ellipse.svg"), 
+    url("../img/ellipse2.svg"); 
+
+    background-position: bottom -100px right 0px, bottom -100px right 0px;
+    background-repeat: no-repeat, no-repeat;
+    background-size: auto, auto;
+}
+
+.main_section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4rem;
+}
+
+.left_container {
+    width: 50%;
+}
+
+.right_container {
+    width: 50%;
+}

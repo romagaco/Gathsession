@@ -1,0 +1,83 @@
+.parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    width: 100%; 
+    height: 100%; 
+}
+
+.div1, .div2, .div3, .div4, .div5 {
+    place-self: center; 
+    background-repeat: no-repeat;  
+    background-clip: border-box; 
+}
+
+
+.div1 {
+    grid-area: 1 / 1 / 4 / 2;
+    width: 240px;
+    height: 415px;
+    background-color: #6E1FED;
+    opacity: 1;
+    border-radius: 90px;
+    place-self: center; 
+    background-image: url("../img/serious-calm-guy.png");
+}
+
+
+.div2 {
+    grid-area: 4 / 1 / 6 / 2;
+    width: 240px;
+    height: 240px;
+    opacity: 1;
+    border-radius: 90px;
+    background-color: #DB2A6B;
+    place-self: center; 
+    background-image: url("../img/glasses.png");
+    background-position: 49% 51%; 
+    background-size:  900px  900px;
+}
+
+
+.div3 {
+    grid-area: 1 / 2 / 3 / 3;
+    width: 240px;
+    height: 240px;
+    background-color: #60D3D9;
+    opacity: 1;
+    border-radius: 90px;
+    place-self: center; 
+    background-image: url("../img/pretty.png");
+    background-position: 50% 10%; 
+    background-size:  700px  470px;
+}
+
+
+.div4 {
+    grid-area: 3 / 2 / 6 / 3;
+    width: 240px;
+    height: 415px;
+    opacity: 1;
+    border-radius: 90px;
+    background-color: #FF7E29;
+    place-self: center; 
+    background-image: url("../img/positive-smiling.png");
+    background-position: 49% 11%; 
+    background-size:  805px  510px;
+}
+
+
+.div5 {
+    grid-area: 1 / 3 / 6 / 4;
+    width: 240px;
+    height: 509px;
+    opacity: 1;
+    border-radius: 90px;
+    background-color: #F4B840;
+    place-self: center; 
+    background-image: url("../img/positive.png");
+    background-position: 49% 30%; 
+    background-size:  926px  601px;
+}
